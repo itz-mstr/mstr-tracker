@@ -23,7 +23,7 @@ const APP_DATA = {
       "notes": "Premier extreme",
       "yt": "https://www.youtube.com/watch?v=YuuGDuAtbyU&list=RDYuuGDuAtbyU&start_radio=1&pp=ygUNaHlwZXJzb25pYyBnZKAHAQ%3D%3D",
       "banner": "",
-      "hardestRank": 16
+      "hardestRank": 17
     },
     {
       "order": 2,
@@ -38,7 +38,7 @@ const APP_DATA = {
       "notes": "fnaf",
       "yt": "https://www.youtube.com/watch?v=bKHufTQ42Po&list=RDbKHufTQ42Po&start_radio=1&pp=ygUNYWxsZWdpYW5jZSBnZKAHAQ%3D%3D",
       "banner": "",
-      "hardestRank": 14
+      "hardestRank": 15
     },
     {
       "order": 3,
@@ -53,7 +53,7 @@ const APP_DATA = {
       "notes": "peak",
       "yt": "https://www.youtube.com/watch?v=6Nlf6Yd36GM&list=RD6Nlf6Yd36GM&start_radio=1&pp=ygUMdWx0cmFzYW5zIGdkoAcB0gcJCSsMAYcqIYzv",
       "banner": "",
-      "hardestRank": 13
+      "hardestRank": 14
     },
     {
       "order": 4,
@@ -68,7 +68,7 @@ const APP_DATA = {
       "notes": "80 fluke from 19, fait en 2 jours. Dédicaces à /w Sukuna",
       "yt": "https://www.youtube.com/watch?v=V8Ct8Ym2jAQ&list=RDV8Ct8Ym2jAQ&start_radio=1&pp=ygUJbW9tZW50IGdkoAcB",
       "banner": "",
-      "hardestRank": 7
+      "hardestRank": 8
     },
     {
       "order": 5,
@@ -83,7 +83,7 @@ const APP_DATA = {
       "notes": "1 attempt après ne pas avoir jouer pendant 2 semaine",
       "yt": "https://www.youtube.com/watch?v=yQRMhKruCPw&pp=ygUKYXp1cml0ZSBnZA%3D%3D",
       "banner": "",
-      "hardestRank": 10
+      "hardestRank": 11
     },
     {
       "order": 6,
@@ -98,7 +98,7 @@ const APP_DATA = {
       "notes": "juste trop fun",
       "yt": "https://www.youtube.com/watch?v=LoSJsADmyEQ&list=RDLoSJsADmyEQ&start_radio=1&pp=ygUHbml3YSBnZKAHAQ%3D%3D",
       "banner": "",
-      "hardestRank": 21
+      "hardestRank": 22
     },
     {
       "order": 7,
@@ -113,7 +113,7 @@ const APP_DATA = {
       "notes": "pas bien foutu mais consistant donc cv",
       "yt": "https://www.youtube.com/watch?v=5myLqGFhIw0&list=RD5myLqGFhIw0&start_radio=1&pp=ygUKZ3Jhdml0eSBnZKAHAdIHCQkrDAGHKiGM7w%3D%3D",
       "banner": "",
-      "hardestRank": 8
+      "hardestRank": 9
     },
     {
       "order": 8,
@@ -128,7 +128,7 @@ const APP_DATA = {
       "notes": "j'avoue c un peu unbalanced",
       "yt": "https://www.youtube.com/watch?v=jJIcx44_4-8&list=RDjJIcx44_4-8&start_radio=1&pp=ygURZGVjZXB0aW9uIGRpdmUgZ2SgBwE%3D",
       "banner": "",
-      "hardestRank": 12
+      "hardestRank": 13
     },
     {
       "order": 9,
@@ -143,7 +143,7 @@ const APP_DATA = {
       "notes": "tg monocouille demon",
       "yt": "https://www.youtube.com/watch?v=J90L73YOR3k&pp=ygUMY2F0YWNseXNtIGdk",
       "banner": "",
-      "hardestRank": 19
+      "hardestRank": 20
     },
     {
       "order": 10,
@@ -158,7 +158,7 @@ const APP_DATA = {
       "notes": "j'aime meme si c'est guitar pedo style",
       "yt": "https://www.youtube.com/watch?v=JS_0jD_Ihqc&pp=ygUNZWxlY3Ryb2x1eCBnZA%3D%3D",
       "banner": "",
-      "hardestRank": 11
+      "hardestRank": 12
     },
     {
       "order": 11,
@@ -218,7 +218,7 @@ const APP_DATA = {
       "notes": "Gambling demon, pas fun",
       "yt": "https://www.youtube.com/watch?v=lsT5TjQ1Ubc&pp=ygURYmxhY2sgYmxpenphcmQgZ2Q%3D",
       "banner": "",
-      "hardestRank": 5
+      "hardestRank": 6
     },
     {
       "order": 15,
@@ -233,7 +233,7 @@ const APP_DATA = {
       "notes": "MOGGED",
       "yt": "https://www.youtube.com/watch?v=LPnePiLQfkQ&list=RDLPnePiLQfkQ&start_radio=1&pp=ygUJYnJ1dGFsIGdkoAcB",
       "banner": "",
-      "hardestRank": 23
+      "hardestRank": 24
     },
     {
       "order": 16,
@@ -248,7 +248,7 @@ const APP_DATA = {
       "notes": "le niveau a rien pour lui",
       "yt": "https://www.youtube.com/watch?v=zgsk4Y7UVHc&list=RDzgsk4Y7UVHc&start_radio=1&pp=ygUPZGV2aWxzIGRpc2NvIGdkoAcB",
       "banner": "",
-      "hardestRank": 22
+      "hardestRank": 23
     },
     {
       "order": 17,
@@ -263,7 +263,7 @@ const APP_DATA = {
       "notes": "c'est génial",
       "yt": "https://www.youtube.com/watch?v=9RXb8gaY54Y&list=RD9RXb8gaY54Y&start_radio=1&pp=ygUVQlJPT0tMWU4gQkxPT0QgUE9QIGdkoAcB0gcJCSsMAYcqIYzv",
       "banner": "",
-      "hardestRank": 17
+      "hardestRank": 18
     },
     {
       "order": 18,
@@ -293,7 +293,7 @@ const APP_DATA = {
       "notes": "NEW HARDEST MOBILE",
       "yt": "https://www.youtube.com/watch?v=LmASsw7tjZM&pp=ygUUdW5sZWFzaCB3aGFsZSB3aGFsZXM%3D",
       "banner": "",
-      "hardestRank": 15
+      "hardestRank": 16
     },
     {
       "order": 20,
@@ -308,7 +308,7 @@ const APP_DATA = {
       "notes": "tout ceux qui disent que c'est boring je vous bz",
       "yt": "https://www.youtube.com/watch?v=QE3oVDW-jUM&pp=ygUPc2lnbWEgaW50ZXJmYWNl",
       "banner": "",
-      "hardestRank": 9
+      "hardestRank": 10
     },
     {
       "order": 21,
@@ -323,7 +323,7 @@ const APP_DATA = {
       "notes": "beat avec under_lie, trop bien comme 2 player mais giga chokepoint",
       "yt": "https://www.youtube.com/watch?v=NlkunfaL9tc&list=RDNlkunfaL9tc&start_radio=1&pp=ygUMQmFuZyBnYW5nbmdkoAcB",
       "banner": "",
-      "hardestRank": 20
+      "hardestRank": 21
     },
     {
       "order": 22,
@@ -338,7 +338,7 @@ const APP_DATA = {
       "notes": "fun mais c'est tlm predrop carried donc sa baisse l'enjoyment",
       "yt": "https://www.youtube.com/watch?v=KJDvv9RybuI&list=RDKJDvv9RybuI&start_radio=1&pp=ygUMbWFrZSBpdCBkcm9woAcB",
       "banner": "",
-      "hardestRank": 18
+      "hardestRank": 19
     },
     {
       "order": 23,
@@ -353,7 +353,22 @@ const APP_DATA = {
       "notes": "true gambling demon",
       "yt": "https://www.youtube.com/watch?v=s2pG1A3SZ9E&list=RDs2pG1A3SZ9E&start_radio=1&pp=ygUNbmV3IHJlY29yZCBnZKAHAQ%3D%3D",
       "banner": "",
-      "hardestRank": 6
+      "hardestRank": 7
+    },
+    {
+      "order": 24,
+      "level": "Xronier",
+      "publisher": "zJinoBeats",
+      "date": "15/11/2026",
+      "enjoyment": 95,
+      "worstFail": "71%",
+      "attempts": "2672",
+      "hardest": "Non",
+      "top": 556,
+      "notes": "j'ai bu le level, c'est tout",
+      "yt": "https://www.youtube.com/watch?v=MV_6CoBr74c&pp=ygUKeHJvbmllciBnZA%3D%3D",
+      "banner": "",
+      "hardestRank": 5
     }
   ],
   "wanted": [
@@ -364,15 +379,6 @@ const APP_DATA = {
       "top": 508,
       "notes": "",
       "yt": "https://www.youtube.com/watch?v=D4NPWR76V9U&pp=ygUKb21pY3JvbiBnZA%3D%3D",
-      "banner": ""
-    },
-    {
-      "order": 9,
-      "level": "Xronier",
-      "publisher": "zJinoBeatz",
-      "top": 556,
-      "notes": "",
-      "yt": "https://www.youtube.com/watch?v=MV_6CoBr74c&pp=ygUKeHJvbmllciBnZA%3D%3D",
       "banner": ""
     },
     {
@@ -553,15 +559,6 @@ const APP_DATA = {
       "top": 1611,
       "notes": "",
       "yt": "https://www.youtube.com/watch?v=6YzbM1egN1w&list=RD6YzbM1egN1w&start_radio=1&pp=ygUTU3dlYXRoZXIgd2VhdGhlciBnZKAHAQ%3D%3D",
-      "banner": ""
-    },
-    {
-      "order": 47,
-      "level": "New Record",
-      "publisher": "lTemp",
-      "top": 719,
-      "notes": "",
-      "yt": "https://www.youtube.com/watch?v=GamAMATmTo8&list=RDGamAMATmTo8&start_radio=1&pp=ygUNbmV3IHJlY29yZCBnZKAHAQ%3D%3D",
       "banner": ""
     },
     {
@@ -800,19 +797,6 @@ const APP_DATA = {
     }
   ],
   "progress": [
-    {
-      "level": "Xronier",
-      "publisher": "zJinoBeats",
-      "top": 556,
-      "attempts": "2348",
-      "bestFromZero": "57",
-      "bestRun": "35-100",
-      "runsCount": "2",
-      "updatedAt": 1794576772592,
-      "notes": "",
-      "yt": "https://www.youtube.com/watch?v=MV_6CoBr74c&pp=ygUKeHJvbmllciBnZA%3D%3D",
-      "banner": ""
-    },
     {
       "level": "Nervhell",
       "publisher": "ASVTeam",
